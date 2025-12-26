@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    width: 49px;
+    height: 30px;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.header2{
+    width: 51px;
+    height: 28px;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.header3{
+    width: 51px;
+    height: 28px;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.header4{
+    width: 51px;
+    height: 28px;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.body p{
+   gap: 50px;
+   
+}
